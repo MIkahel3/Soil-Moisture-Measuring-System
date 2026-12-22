@@ -1,4 +1,9 @@
 # Soil Moisture Measuring System
+ [TinkerCad simulation](https://www.tinkercad.com/things/dfAvibRYmBo-soil-moisture-sensor/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall)
+ 
+![Project](images/Captură%20de%20ecran%202026-12-22%20122051.png)
+
+>This simulation was designed and tested exclusively on TinkerCad Circuits.
 
 ## Project Description
  This project uses an **Arduino Uno** to which a **resistive moisture sensor** is connected, measuring the resistance between the two probes stuck in the soil, thus determinating it's humidity.
