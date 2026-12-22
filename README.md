@@ -8,7 +8,7 @@
 ## Project Description
  This project uses an **Arduino Uno** to which a **resistive moisture sensor** is connected, measuring the resistance between the two probes stuck in the soil, thus determinating it's humidity.
  
- The humidity states are displayed on a **I2C LCD1602** Display.
+ The humidity states are displayed on an **I2C LCD1602** Display.
 
  ## How It Works
   1. Read the value of the resistance between the two probes
