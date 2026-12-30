@@ -18,14 +18,14 @@
 ## Components
  - Arduino Uno
  - Resistive Moisture Sensor
- - I2C LCD1602 Display
+ - I2C LCD1602 Display (PCF8574-based type, 39 (0x27) address)
 
 ## Connections
 | Component | Pin | Arduino Pin |
 |:---------:|:---:|:-----------:|
-| M. Sensor^| VCC | 5V          |
-| M. Sensor^| GND | GND         |
-| M. Sensor^| SIG | A0          |
+| M. Sensor | VCC^| 5V          |
+| M. Sensor | GND^| GND         |
+| M. Sensor | SIG^| A0          |
 | LCD       | GND | GND         |
 | LCD       | VCC | 5V          |
 | LCD       | SDA | A4          |
